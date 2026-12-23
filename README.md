@@ -106,8 +106,8 @@ Pull requests merged into projects I use:
 
 <br/>
 
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PeterLinuxOSS&theme=github_dark" alt="Top languages by repository" />
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=PeterLinuxOSS&theme=github_dark" alt="GitHub stats" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PeterLinuxOSS&theme=github_dark" alt="Top languages by repository" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=PeterLinuxOSS&theme=github_dark" alt="GitHub stats" />
 
 <br/>
 
