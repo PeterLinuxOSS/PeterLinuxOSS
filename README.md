@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Peter%20Rigo&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Infrastructure%20%C2%B7%20Home%20Automation%20%C2%B7%20Embedded&descAlignY=55&descSize=15" width="100%" />
 
 <a href="https://peterlinuxos.me/"><img src="https://img.shields.io/badge/peterlinuxos.me-F08A3E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="peterlinuxos.me" /></a>
-<a href="https://datasoftware.sk"><img src="https://img.shields.io/badge/datasoftware.sk-0f2027?style=for-the-badge&logo=firefoxbrowser&logoColor=white" /></a>
+<a href="https://datasoftware.sk"><img src="https://img.shields.io/badge/datasoftware.sk-0f2027?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="datasoftware.sk" /></a>
 
 </div>
 
@@ -27,10 +27,26 @@ More about me, my competitions, wingfoil and PyroMusic: **[peterlinuxos.me](http
 
 | Project | |
 |---|---|
+| **[ha-cover-logic](https://github.com/PeterLinuxOSS/ha-cover-logic)** | Rule-based blinds and shutters for Home Assistant — sun shading, slat angle, and a reason for every move · [docs](https://peterlinuxoss.github.io/ha-cover-logic/) · in HACS |
 | **[pneuracer2.0](https://github.com/PeterLinuxOSS/pneuracer2.0)** | Compressed-air powered RC car for the Pneuracer competition — custom dual ESP32-S3 board, 8 PCB revisions |
-| **[iSauna](https://github.com/PeterLinuxOSS/iSauna)** | Native Home Assistant integration for iSauna control units |
+| **[iSauna](https://github.com/PeterLinuxOSS/iSauna)** | Native Home Assistant integration for iSauna control units · in HACS |
 | **[esphome-smart-sofa](https://github.com/PeterLinuxOSS/esphome-smart-sofa)** | Position-aware motorised recliner sofa — ESP32 + INA226 current-sensed end stops, no limit switches |
 | **[linefollower-ROBO2025](https://github.com/PeterLinuxOSS/linefollower-ROBO2025)** | Line-following robot for the ROBO 2025 competition |
+
+---
+
+## `~$ git log --merged upstream`
+
+Pull requests merged into projects I use:
+
+| Project | What I added |
+|---|---|
+| **[Home Assistant Core](https://github.com/home-assistant/core/pull/178096)** | Heating circuit select for Tado zones |
+| **[ESPHome](https://github.com/esphome/esphome/pull/19019)** | Nextion displays keep a queued command when an unrelated response arrives |
+| **[Mushroom cards](https://github.com/piitaya/lovelace-mushroom/pulls?q=is%3Apr+is%3Amerged+author%3APeterLinuxOSS)** | Cover and fan cards ignore controls the entity does not support |
+| **[NSPanel Easy](https://github.com/edwardtfn/NSPanel-Easy/pulls?q=is%3Apr+is%3Amerged+author%3APeterLinuxOSS)** | Cover tilt control, fan preset modes, button fixes |
+| **[OpenMower for HA](https://github.com/vermut/ha_openmower/pulls?q=is%3Apr+is%3Amerged+author%3APeterLinuxOSS)** | Rain detection, mow motor RPM and current area sensors |
+| **[Home Mind](https://github.com/hoornet/home-mind/pulls?q=is%3Apr+is%3Amerged+author%3APeterLinuxOSS)** | Home Assistant add-on, Gemini support, much smaller prompts |
 
 ---
 
@@ -86,21 +102,16 @@ More about me, my competitions, wingfoil and PyroMusic: **[peterlinuxos.me](http
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PeterLinuxOSS&theme=github_dark" width="100%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PeterLinuxOSS&theme=github_dark" width="100%" alt="Contribution graph" />
 
 <br/>
 
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PeterLinuxOSS&theme=github_dark" />
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=PeterLinuxOSS&theme=github_dark" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=PeterLinuxOSS&theme=github_dark" alt="Top languages by repository" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=PeterLinuxOSS&theme=github_dark" alt="GitHub stats" />
 
 <br/>
 
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=PeterLinuxOSS&theme=github_dark" />
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=PeterLinuxOSS&theme=github_dark&utcOffset=1" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=PeterLinuxOSS&hide_border=true&background=0d1117&stroke=203a43&ring=2c5364&fire=E57000&currStreakLabel=2c5364&sideLabels=8b949e&dates=8b949e&sideNums=c9d1d9&currStreakNum=c9d1d9" />
+<img src="https://streak-stats.demolab.com/?user=PeterLinuxOSS&hide_border=true&background=0d1117&stroke=203a43&ring=2c5364&fire=E57000&currStreakLabel=2c5364&sideLabels=8b949e&dates=8b949e&sideNums=c9d1d9&currStreakNum=c9d1d9" alt="Contribution streak" />
 
 <br/><br/>
 
