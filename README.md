@@ -17,7 +17,7 @@ More about me, my competitions, wingfoil and PyroMusic: **[peterlinuxos.me](http
 
 - 🏗️ Virtualized infrastructure on Proxmox and VMware ESXi — servers, backup, monitoring
 - 🌐 Networks, firewalls, endpoints, cloud, CCTV — whatever the client actually needs
-- 🔌 Custom ESP32-S3 boards, from schematic to firmware
+- 🔌 Custom electronics, from schematic to firmware
 - 🎓 Reading for a **BSc in Software Development** at Unicorn University, Prague
 - 🌊 Wingfoiler when the wind shows up
 
